@@ -1,0 +1,13 @@
+C:\Users\USER\source\repos\TaharetBoruMontaj\TaharetBoruMontaj\obj\Debug\TaharetBoruMontaj.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\TaharetBoruMontaj\TaharetBoruMontaj\obj\Debug\TaharetBoruMontaj.Properties.Resources.resources
+C:\Users\USER\source\repos\TaharetBoruMontaj\TaharetBoruMontaj\obj\Debug\TaharetBoruMontaj.csproj.GenerateResource.cache
+C:\Users\USER\source\repos\TaharetBoruMontaj\TaharetBoruMontaj\obj\Debug\TaharetBoruMontaj.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\TaharetBoruMontaj\TaharetBoruMontaj\bin\Debug\TaharetBoruMontaj.exe.config
+C:\Users\USER\source\repos\TaharetBoruMontaj\TaharetBoruMontaj\bin\Debug\TaharetBoruMontaj.exe
+C:\Users\USER\source\repos\TaharetBoruMontaj\TaharetBoruMontaj\bin\Debug\TaharetBoruMontaj.pdb
+C:\Users\USER\source\repos\TaharetBoruMontaj\TaharetBoruMontaj\bin\Debug\DataAccessLayer.dll
+C:\Users\USER\source\repos\TaharetBoruMontaj\TaharetBoruMontaj\bin\Debug\DataAccessLayer.pdb
+C:\Users\USER\source\repos\TaharetBoruMontaj\TaharetBoruMontaj\obj\Debug\TaharetB.6BA4C7B1.Up2Date
+C:\Users\USER\source\repos\TaharetBoruMontaj\TaharetBoruMontaj\obj\Debug\TaharetBoruMontaj.exe
+C:\Users\USER\source\repos\TaharetBoruMontaj\TaharetBoruMontaj\obj\Debug\TaharetBoruMontaj.pdb
+C:\Users\USER\source\repos\TaharetBoruMontaj\TaharetBoruMontaj\obj\Debug\TaharetBoruMontaj.LoginPage.resources
