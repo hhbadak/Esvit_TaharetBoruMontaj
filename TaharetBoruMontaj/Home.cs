@@ -22,15 +22,6 @@ namespace TaharetBoruMontaj
 
         private void Home_Load(object sender, EventArgs e)
         {
-            LoginPage frm = new LoginPage();
-
-            if (frm.ShowDialog() == DialogResult.OK)
-            {
-                // Assume Helpers.isLogin is a static property holding the logged-in user's info
-                Employee model = Helpers.isLogin;
-                Home.LoginUser.ID = model.ID; // Assuming QualityPersonalID is obtained from the logged-in user
-            }
-            
             // ComboBox'a hata listesini yüklüyoruz
             var resultList = dm.getResultList();
             if (resultList != null)
@@ -38,7 +29,7 @@ namespace TaharetBoruMontaj
                 cb_result.DataSource = resultList;
                 cb_result.ValueMember = "ID";
                 cb_result.DisplayMember = "Name";
-                
+
                 // ID=1 olan öğeyi otomatik seç (genellikle "Hatasız")
                 cb_result.SelectedValue = 1;
             }
@@ -125,6 +116,13 @@ namespace TaharetBoruMontaj
                     return;
                 }
 
+                // Barkodun Products tablosunda var olup olmadığını kontrol et
+                if (!dm.isProductExists(tb_barcode.Text))
+                {
+                    MessageBox.Show("Kalite girişi yapılmamıştır.\n\nBu barkod Products tablosunda bulunmuyor.\nLütfen önce ürünü sisteme ekleyiniz.", "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    tb_barcode.SelectAll();
+                    return;
+                }
                 DataAccessLayer.Kalite_TaharetBoruMontaj taharet = new DataAccessLayer.Kalite_TaharetBoruMontaj();
                 
                 taharet.Barcode = tb_barcode.Text;

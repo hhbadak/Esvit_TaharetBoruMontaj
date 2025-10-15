@@ -29,7 +29,13 @@ namespace TaharetBoruMontaj
                     if (model.ID != 0)
                     {
                         Home.LoginUser = model;
-                        this.Close();
+                        this.Hide(); // LoginPage'i gizle
+                        
+                        // Home formunu aç
+                        Home homeForm = new Home();
+                        homeForm.ShowDialog();
+                        
+                        this.Close(); // LoginPage'i kapat
                     }
                     else
                     {

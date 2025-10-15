@@ -3,8 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{19CC60FB-F9D9-473C-B73E-DBDFBA5C6CA5}|TaharetBoruMontaj\\TaharetBoruMontaj.csproj|c:\\users\\user\\source\\repos\\taharetborumontaj\\taharetborumontaj\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{19CC60FB-F9D9-473C-B73E-DBDFBA5C6CA5}|TaharetBoruMontaj\\TaharetBoruMontaj.csproj|solutionrelative:taharetborumontaj\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{A436832B-11A5-4E62-A243-BFC8CD8657ED}|DataAccessLayer\\DataAccessLayer.csproj|c:\\users\\user\\source\\repos\\taharetborumontaj\\dataaccesslayer\\datamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A436832B-11A5-4E62-A243-BFC8CD8657ED}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\datamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19CC60FB-F9D9-473C-B73E-DBDFBA5C6CA5}|TaharetBoruMontaj\\TaharetBoruMontaj.csproj|C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\taharetborumontaj\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19CC60FB-F9D9-473C-B73E-DBDFBA5C6CA5}|TaharetBoruMontaj\\TaharetBoruMontaj.csproj|solutionrelative:taharetborumontaj\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19CC60FB-F9D9-473C-B73E-DBDFBA5C6CA5}|TaharetBoruMontaj\\TaharetBoruMontaj.csproj|C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\taharetborumontaj\\loginpage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19CC60FB-F9D9-473C-B73E-DBDFBA5C6CA5}|TaharetBoruMontaj\\TaharetBoruMontaj.csproj|solutionrelative:taharetborumontaj\\loginpage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{19CC60FB-F9D9-473C-B73E-DBDFBA5C6CA5}|TaharetBoruMontaj\\TaharetBoruMontaj.csproj|C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\taharetborumontaj\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -15,24 +23,36 @@
       "RelativeMoniker": "D:0:0:{19CC60FB-F9D9-473C-B73E-DBDFBA5C6CA5}|TaharetBoruMontaj\\TaharetBoruMontaj.csproj|solutionrelative:taharetborumontaj\\loginpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A436832B-11A5-4E62-A243-BFC8CD8657ED}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\dataaccesslayer\\datamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A436832B-11A5-4E62-A243-BFC8CD8657ED}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\datamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{19CC60FB-F9D9-473C-B73E-DBDFBA5C6CA5}|TaharetBoruMontaj\\TaharetBoruMontaj.csproj|C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\taharetborumontaj\\helpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19CC60FB-F9D9-473C-B73E-DBDFBA5C6CA5}|TaharetBoruMontaj\\TaharetBoruMontaj.csproj|solutionrelative:taharetborumontaj\\helpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{19CC60FB-F9D9-473C-B73E-DBDFBA5C6CA5}|TaharetBoruMontaj\\TaharetBoruMontaj.csproj|C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\taharetborumontaj\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{19CC60FB-F9D9-473C-B73E-DBDFBA5C6CA5}|TaharetBoruMontaj\\TaharetBoruMontaj.csproj|solutionrelative:taharetborumontaj\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{19CC60FB-F9D9-473C-B73E-DBDFBA5C6CA5}|TaharetBoruMontaj\\TaharetBoruMontaj.csproj|C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\taharetborumontaj\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{19CC60FB-F9D9-473C-B73E-DBDFBA5C6CA5}|TaharetBoruMontaj\\TaharetBoruMontaj.csproj|solutionrelative:taharetborumontaj\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{19CC60FB-F9D9-473C-B73E-DBDFBA5C6CA5}|TaharetBoruMontaj\\TaharetBoruMontaj.csproj|C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\taharetborumontaj\\home.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{19CC60FB-F9D9-473C-B73E-DBDFBA5C6CA5}|TaharetBoruMontaj\\TaharetBoruMontaj.csproj|solutionrelative:taharetborumontaj\\home.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{A436832B-11A5-4E62-A243-BFC8CD8657ED}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\dataaccesslayer\\qualitylist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A436832B-11A5-4E62-A243-BFC8CD8657ED}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\qualitylist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A436832B-11A5-4E62-A243-BFC8CD8657ED}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\dataaccesslayer\\resultlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A436832B-11A5-4E62-A243-BFC8CD8657ED}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\resultlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A436832B-11A5-4E62-A243-BFC8CD8657ED}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\dataaccesslayer\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A436832B-11A5-4E62-A243-BFC8CD8657ED}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A436832B-11A5-4E62-A243-BFC8CD8657ED}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\dataaccesslayer\\kalite_taharetborumontaj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A436832B-11A5-4E62-A243-BFC8CD8657ED}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\kalite_taharetborumontaj.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{19CC60FB-F9D9-473C-B73E-DBDFBA5C6CA5}|TaharetBoruMontaj\\TaharetBoruMontaj.csproj|C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\taharetborumontaj\\loginpage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{19CC60FB-F9D9-473C-B73E-DBDFBA5C6CA5}|TaharetBoruMontaj\\TaharetBoruMontaj.csproj|solutionrelative:taharetborumontaj\\loginpage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A436832B-11A5-4E62-A243-BFC8CD8657ED}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\dataaccesslayer\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A436832B-11A5-4E62-A243-BFC8CD8657ED}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A436832B-11A5-4E62-A243-BFC8CD8657ED}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\dataaccesslayer\\connectionstrings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -41,18 +61,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{19CC60FB-F9D9-473C-B73E-DBDFBA5C6CA5}|TaharetBoruMontaj\\TaharetBoruMontaj.csproj|C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\taharetborumontaj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{19CC60FB-F9D9-473C-B73E-DBDFBA5C6CA5}|TaharetBoruMontaj\\TaharetBoruMontaj.csproj|solutionrelative:taharetborumontaj\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{19CC60FB-F9D9-473C-B73E-DBDFBA5C6CA5}|TaharetBoruMontaj\\TaharetBoruMontaj.csproj|C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\taharetborumontaj\\helpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{19CC60FB-F9D9-473C-B73E-DBDFBA5C6CA5}|TaharetBoruMontaj\\TaharetBoruMontaj.csproj|solutionrelative:taharetborumontaj\\helpers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A436832B-11A5-4E62-A243-BFC8CD8657ED}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\dataaccesslayer\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A436832B-11A5-4E62-A243-BFC8CD8657ED}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A436832B-11A5-4E62-A243-BFC8CD8657ED}|DataAccessLayer\\DataAccessLayer.csproj|C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\dataaccesslayer\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A436832B-11A5-4E62-A243-BFC8CD8657ED}|DataAccessLayer\\DataAccessLayer.csproj|solutionrelative:dataaccesslayer\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -62,97 +70,83 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Home.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\Home.cs",
-              "RelativeDocumentMoniker": "TaharetBoruMontaj\\Home.cs",
-              "ToolTip": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\Home.cs",
-              "RelativeToolTip": "TaharetBoruMontaj\\Home.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAQwCQAAAAoAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "QualityList.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\DataAccessLayer\\QualityList.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\QualityList.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\DataAccessLayer\\QualityList.cs",
+              "RelativeToolTip": "DataAccessLayer\\QualityList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T13:11:02.902Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-15T08:44:05.918Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "LoginPage.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\LoginPage.cs",
-              "RelativeDocumentMoniker": "TaharetBoruMontaj\\LoginPage.cs",
-              "ToolTip": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\LoginPage.cs",
-              "RelativeToolTip": "TaharetBoruMontaj\\LoginPage.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAQwCAAAAAVAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "ResultList.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\DataAccessLayer\\ResultList.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\ResultList.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\DataAccessLayer\\ResultList.cs",
+              "RelativeToolTip": "DataAccessLayer\\ResultList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T13:08:44.12Z"
+              "WhenOpened": "2025-10-15T08:41:01.583Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "LoginPage.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\LoginPage.Designer.cs",
-              "RelativeDocumentMoniker": "TaharetBoruMontaj\\LoginPage.Designer.cs",
-              "ToolTip": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\LoginPage.Designer.cs",
-              "RelativeToolTip": "TaharetBoruMontaj\\LoginPage.Designer.cs",
-              "ViewState": "AgIAAEEAAAAAAAAAAAAUwFcAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T13:08:15.413Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Home.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\Home.Designer.cs",
-              "RelativeDocumentMoniker": "TaharetBoruMontaj\\Home.Designer.cs",
-              "ToolTip": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\Home.Designer.cs",
-              "RelativeToolTip": "TaharetBoruMontaj\\Home.Designer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T13:07:11.846Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Products.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\DataAccessLayer\\Products.cs",
-              "RelativeDocumentMoniker": "DataAccessLayer\\Products.cs",
-              "ToolTip": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\DataAccessLayer\\Products.cs",
-              "RelativeToolTip": "DataAccessLayer\\Products.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAgwCAAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T13:00:29.592Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "DataModel.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\DataAccessLayer\\DataModel.cs",
-              "RelativeDocumentMoniker": "DataAccessLayer\\DataModel.cs",
-              "ToolTip": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\DataAccessLayer\\DataModel.cs",
-              "RelativeToolTip": "DataAccessLayer\\DataModel.cs",
-              "ViewState": "AgIAAHkAAAAAAAAAAAAgwIQAAABBAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T12:59:48.744Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 6,
               "Title": "Home.cs [Design]",
               "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\Home.cs",
               "RelativeDocumentMoniker": "TaharetBoruMontaj\\Home.cs",
               "ToolTip": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\Home.cs [Design]",
               "RelativeToolTip": "TaharetBoruMontaj\\Home.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T12:57:05.793Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-10-14T12:57:05.793Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
+              "Title": "Home.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\Home.Designer.cs",
+              "RelativeDocumentMoniker": "TaharetBoruMontaj\\Home.Designer.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\Home.Designer.cs",
+              "RelativeToolTip": "TaharetBoruMontaj\\Home.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T13:07:11.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Products.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\DataAccessLayer\\Products.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Products.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\DataAccessLayer\\Products.cs",
+              "RelativeToolTip": "DataAccessLayer\\Products.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T13:00:29.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataModel.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\DataAccessLayer\\DataModel.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\DataModel.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\DataAccessLayer\\DataModel.cs",
+              "RelativeToolTip": "DataAccessLayer\\DataModel.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAiwHUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T12:59:48.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "LoginPage.cs [Design]",
               "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\LoginPage.cs",
               "RelativeDocumentMoniker": "TaharetBoruMontaj\\LoginPage.cs",
@@ -163,31 +157,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Kalite_TaharetBoruMontaj.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\DataAccessLayer\\Kalite_TaharetBoruMontaj.cs",
-              "RelativeDocumentMoniker": "DataAccessLayer\\Kalite_TaharetBoruMontaj.cs",
-              "ToolTip": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\DataAccessLayer\\Kalite_TaharetBoruMontaj.cs",
-              "RelativeToolTip": "DataAccessLayer\\Kalite_TaharetBoruMontaj.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T12:58:36.376Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Helpers.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\Helpers.cs",
-              "RelativeDocumentMoniker": "TaharetBoruMontaj\\Helpers.cs",
-              "ToolTip": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\Helpers.cs",
-              "RelativeToolTip": "TaharetBoruMontaj\\Helpers.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T13:10:32.724Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 13,
               "Title": "ConnectionStrings.cs",
               "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\DataAccessLayer\\ConnectionStrings.cs",
               "RelativeDocumentMoniker": "DataAccessLayer\\ConnectionStrings.cs",
@@ -196,18 +166,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-14T12:59:35.514Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\Program.cs",
-              "RelativeDocumentMoniker": "TaharetBoruMontaj\\Program.cs",
-              "ToolTip": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\Program.cs",
-              "RelativeToolTip": "TaharetBoruMontaj\\Program.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAQwBYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-14T13:20:25.709Z"
             },
             {
               "$type": "Document",
@@ -220,6 +178,78 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-14T13:00:09.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Kalite_TaharetBoruMontaj.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\DataAccessLayer\\Kalite_TaharetBoruMontaj.cs",
+              "RelativeDocumentMoniker": "DataAccessLayer\\Kalite_TaharetBoruMontaj.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\DataAccessLayer\\Kalite_TaharetBoruMontaj.cs",
+              "RelativeToolTip": "DataAccessLayer\\Kalite_TaharetBoruMontaj.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T12:58:36.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginPage.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\LoginPage.Designer.cs",
+              "RelativeDocumentMoniker": "TaharetBoruMontaj\\LoginPage.Designer.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\LoginPage.Designer.cs",
+              "RelativeToolTip": "TaharetBoruMontaj\\LoginPage.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T13:08:15.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Home.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\Home.cs",
+              "RelativeDocumentMoniker": "TaharetBoruMontaj\\Home.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\Home.cs",
+              "RelativeToolTip": "TaharetBoruMontaj\\Home.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAQwIsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T13:11:02.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginPage.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\LoginPage.cs",
+              "RelativeDocumentMoniker": "TaharetBoruMontaj\\LoginPage.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\LoginPage.cs",
+              "RelativeToolTip": "TaharetBoruMontaj\\LoginPage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T13:08:44.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Helpers.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\Helpers.cs",
+              "RelativeDocumentMoniker": "TaharetBoruMontaj\\Helpers.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\Helpers.cs",
+              "RelativeToolTip": "TaharetBoruMontaj\\Helpers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T13:10:32.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\Program.cs",
+              "RelativeDocumentMoniker": "TaharetBoruMontaj\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\TaharetBoruMontaj\\TaharetBoruMontaj\\Program.cs",
+              "RelativeToolTip": "TaharetBoruMontaj\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAQwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T13:20:25.709Z"
             }
           ]
         }

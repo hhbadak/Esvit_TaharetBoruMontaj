@@ -79,7 +79,26 @@ namespace DataAccessLayer
             finally { con.Close(); }
         }
         #endregion
-
+        public bool isProductExists(string barcode)
+        {
+            try
+            {
+                cmd.CommandText = "SELECT COUNT(*) FROM Products WHERE Barcode = @barcode";
+                cmd.Parameters.Clear();
+                cmd.Parameters.AddWithValue("@barcode", barcode);
+                con.Open();
+                int count = Convert.ToInt32(cmd.ExecuteScalar());
+                return count > 0;
+            }
+            catch
+            {
+                return false;
+            }
+            finally
+            {
+                con.Close();
+            }
+        }
         public List<Products> getBarcodeQuality(string barcode)
         {
             List<Products> pr = new List<Products>();
@@ -366,7 +385,7 @@ WHERE CAST(kt.DateTime AS DATE) = CAST(GETDATE() AS DATE)";
         #endregion
 
         #region Result Metot
-    
+
         public bool isThereResult(int id)
         {
             try
